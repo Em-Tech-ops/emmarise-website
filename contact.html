@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f8f9fa, #f8f7f8);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+
+    .contact-card {
+      background: #ffffff;
+      width: 90%;
+      max-width: 420px;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h2 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #444;
+      font-size: 16px;
+      margin: 15px 0;
+    }
+
+    .contact-item {
+      background: #f1f5f9;
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .contact-item span {
+      font-size: 20px;
+      margin-right: 8px;
+    }
+
+    .whatsapp-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 25px;
+      background: #25d366;
+      color: #ffffff;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contact-card">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you. Reach us anytime!</p>
+
+    <div class="contact-item">
+      <p><span>📧</span> ematirial@gmail.com</p>
+    </div>
+
+    <div class="contact-item">
+      <p><span>💬</span> Chat with us on WhatsApp</p>
+      <a 
+        class="whatsapp-btn" 
+        href="https://wa.me/23408122677804" 
+        target="_blank">
+        Open WhatsApp
+      </a>
+    </div>
+
+    <footer>
+      © 2025 Web Dev Academy
+    </footer>
+  </div>
+
+</body>
+</html>
